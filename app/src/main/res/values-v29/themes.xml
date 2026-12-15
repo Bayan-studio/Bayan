@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Bayan.Base" parent="Theme.Bayan.Platform">
+        <item name="android:windowLightNavigationBar">@bool/bayan_light_navigation</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

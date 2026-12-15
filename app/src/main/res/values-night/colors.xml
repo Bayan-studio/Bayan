@@ -1,0 +1,11 @@
+<resources>
+    <color name="bayan_window_background">#101714</color>
+    <color name="bayan_window_accent">#BDE2B5</color>
+    <color name="bayan_icon_background">#14251E</color>
+    <color name="bayan_mark_jade_shade">#73A582</color>
+    <color name="bayan_mark_jade_mid">#98C59B</color>
+    <color name="bayan_mark_jade_light">#C6E4B9</color>
+    <color name="bayan_mark_gold_shade">#C29756</color>
+    <color name="bayan_mark_gold_mid">#E5BD7C</color>
+    <color name="bayan_mark_gold_light">#F6DEAB</color>
+</resources>

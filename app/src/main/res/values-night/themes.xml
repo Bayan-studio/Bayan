@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Bayan.Platform" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">@color/bayan_window_background</item>
+        <item name="android:colorAccent">@color/bayan_window_accent</item>
+    </style>
+    <bool name="bayan_light_navigation">false</bool>
+</resources>

@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="1144" android:viewportHeight="1144">
+    <path android:pathData="M0,0 H1144 V1144 H0 Z" android:fillColor="@color/bayan_icon_background" />
+</vector>

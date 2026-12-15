@@ -1,0 +1,20 @@
+Quran content source: Quran.com / Quran Foundation
+https://quran.com
+https://api.quran.com/api/v4
+
+No Quran text, chapter dataset, or offline Mushaf is bundled with this application.
+The app requests Quran.com resources over HTTPS and stores catalog data and
+user-requested offline packages in its private storage. Saved project documents
+and exported project JSON contain references and editing settings.
+
+Quran content is not licensed here as application source code. Use of Quran.com
+content remains governed by the publisher's applicable terms:
+https://api-docs.quran.com/legal/developer-terms/
+https://quran.com/terms-and-conditions
+
+Attribution: Quran Foundation. Quran text is displayed exactly as received in
+the text_uthmani field. Word references and user editing settings are stored
+separately from the source text. Finished video exports credit the source as
+described in the application.
+
+This notice records provenance; it does not grant an independent data license.
